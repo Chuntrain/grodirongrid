@@ -89,6 +89,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
             gtag('config', '${gaMeasurementId}');
           `}
         </Script>
+        {/* Google AdSense — sitewide client bootstrap */}
+        <Script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9196097472787357"
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
         {children}
       </body>
     </html>

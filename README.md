@@ -46,6 +46,7 @@ Set these before production deploy:
 The app now includes:
 
 - Google Analytics (`G-9N3DKYSSS3`) via gtag.js in `app/layout.tsx`
+- Google AdSense (`ca-pub-9196097472787357`) via adsbygoogle.js in `app/layout.tsx`
 - brand mark assets: `public/favicon.ico`, `public/icon-48.png`, `public/logo.png`, `public/og.png`
 - metadata icons + Open Graph image wiring in `app/layout.tsx`
 - `robots.txt` via `app/robots.ts`
@@ -96,7 +97,7 @@ export default async function Home() {
 After solving (or to unlock answers), **Share** builds a PNG card and a short caption:
 
 - Caption format: brand + puzzle # + date, score hook, play link, `#GridironGrid`
-- Card includes row **team logos** + names, full category labels on the X-axis (wrapped, not truncated), locked player names, and the 9-player pool
+- Card is a **large table**: team logos + full category labels + big player names in each cell, with spreadsheet grid lines
 - Done panel has separate **Copy text** / **Copy image** buttons; downloads and system share use `gridiron-grid-https-gridirongrid.org.png`
 
 ## Optional Dispatch-Owned ChatGPT Sign-In
