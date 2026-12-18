@@ -46,7 +46,7 @@ Set these before production deploy:
 The app now includes:
 
 - Google Analytics (`G-9N3DKYSSS3`) via gtag.js in `app/layout.tsx`
-- Google AdSense (`ca-pub-9196097472787357`) via adsbygoogle.js in `app/layout.tsx`
+- Google AdSense (`ca-pub-9196097472787357`) via adsbygoogle.js + `<meta name="google-adsense-account">` in `app/layout.tsx`
 - brand mark assets: `public/favicon.ico`, `public/icon-48.png`, `public/logo.png`, `public/og.png`
 - metadata icons + Open Graph image wiring in `app/layout.tsx`
 - `robots.txt` via `app/robots.ts`

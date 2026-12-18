@@ -37,6 +37,10 @@ export const metadata: Metadata = {
   verification: {
     google: googleSiteVerification,
   },
+  // AdSense site association meta (required in <head> for every page)
+  other: {
+    "google-adsense-account": "ca-pub-9196097472787357",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
